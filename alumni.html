@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alumni Network — District Student &amp; Youth Digital Portal, Anantnag</title>
+<meta name="description" content="Register as an alumnus of Anantnag district and connect with current students for mentorship and guidance.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="utility-bar">
+  <div class="container">
+    <span class="gov-line"><strong class="gov-prefix">Government of Jammu &amp; Kashmir<span class="gov-sep"> — </span></strong>District Administration, Anantnag</span>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="is-active">EN</button>
+      <button type="button">हिं</button>
+      <button type="button">اردو</button>
+    </div>
+  </div>
+</div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="index.html" class="wordmark">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M20 8v6"/></svg>
+      <span class="wordmark-stack">
+        <strong>SYDP</strong>
+        <small>Anantnag District</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="features.html" class="nav-link">Features</a></li>
+        <li><a href="counselling.html" class="nav-link">Counselling</a></li>
+        <li><a href="career-guidance.html" class="nav-link">Career Guidance</a></li>
+        <li><a href="events.html" class="nav-link">Events</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="notice.html" class="nav-link">Notices</a></li>
+      </ul>
+      <a href="login.html" class="btn btn-clay btn-pulse">Login</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileOverlay">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="features.html">Features</a></li>
+      <li><a href="counselling.html">Counselling</a></li>
+      <li><a href="career-guidance.html">Career Guidance</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="notice.html">Notices</a></li>
+      <li><a href="institutions.html">Institutions</a></li>
+      <li><a href="alumni.html">Alumni</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Alumni Network</span>
+      <h1 style="font-size:clamp(1.6rem,2.6vw,2.2rem);">Stay <span class="text-gradient">connected</span>. Give back.</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span>Alumni</p>
+    </div>
+  </section>
+
+  <section class="section section--loose">
+    <div class="container welcome-grid reveal-stagger">
+      <p class="pull-quote">Alumni not connected with current students — one of the gaps this portal was built to close.</p>
+      <div>
+        <p>Every school and college in Anantnag has generations of students who've gone on to build careers, run businesses, and lead in their fields. Until now, there's been no easy way for them to stay in touch with the institutions that shaped them.</p>
+        <p>The Alumni Network changes that. Register once, and current students in your field of study or interest can reach out for mentorship, career advice, or simply a conversation with someone who's been where they are.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section section--sand">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Getting Started</span>
+        <h2>How it works</h2>
+      </div>
+      <div class="steps-row reveal-stagger">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <h3 style="font-size:1.15rem;">Register</h3>
+          <p style="font-size:0.92rem;">Tell us which school or college you attended, and when.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <h3 style="font-size:1.15rem;">Get verified</h3>
+          <p style="font-size:0.92rem;">The district team confirms your details before activating your alumni profile.</p>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <h3 style="font-size:1.15rem;">Connect &amp; mentor</h3>
+          <p style="font-size:0.92rem;">Current students can reach out to you directly for mentorship and guidance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTRATION FORM -->
+  <section class="section">
+    <div class="container" style="max-width:640px;">
+      <div class="section-head reveal">
+        <span class="eyebrow">Join the Network</span>
+        <h2>Alumni registration</h2>
+      </div>
+
+      <div id="alumniFormWrap" class="reveal">
+        <form class="booking-form js-mock-form" id="alumniForm" data-wrap="#alumniFormWrap" data-confirm="#alumniConfirmation" data-name-field="#alumName" novalidate>
+          <div class="form-row">
+            <label for="alumName">Full name</label>
+            <input type="text" id="alumName" name="alumName" required>
+            <span class="field-error">Please enter your name.</span>
+          </div>
+
+          <div class="form-two">
+            <div class="form-row">
+              <label for="alumInstitution">School / College attended</label>
+              <input type="text" id="alumInstitution" name="alumInstitution" required>
+              <span class="field-error">Please enter your institution.</span>
+            </div>
+            <div class="form-row">
+              <label for="alumYear">Batch / Graduation year</label>
+              <input type="text" id="alumYear" name="alumYear" placeholder="e.g. 2014" required>
+              <span class="field-error">Please enter your graduation year.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <label for="alumOccupation">Current occupation</label>
+            <input type="text" id="alumOccupation" name="alumOccupation" placeholder="e.g. Software Engineer, Doctor, Civil Servant">
+          </div>
+
+          <div class="form-row">
+            <label for="alumMentor">Areas you can mentor in</label>
+            <input type="text" id="alumMentor" name="alumMentor" placeholder="e.g. Engineering entrance exams, career transitions">
+          </div>
+
+          <div class="form-two">
+            <div class="form-row">
+              <label for="alumEmail">Email</label>
+              <input type="email" id="alumEmail" name="alumEmail" required>
+              <span class="field-error">Please enter a valid email.</span>
+            </div>
+            <div class="form-row">
+              <label for="alumPhone">Phone</label>
+              <input type="tel" id="alumPhone" name="alumPhone" required>
+              <span class="field-error">Please enter a phone number.</span>
+            </div>
+          </div>
+
+          <div class="consent-row">
+            <input type="checkbox" id="alumConsent" name="alumConsent" required>
+            <label for="alumConsent">I understand my details will be verified before my alumni profile is activated.</label>
+          </div>
+
+          <button type="submit" class="btn btn-clay" style="width:100%; justify-content:center;">Register as Alumni</button>
+        </form>
+      </div>
+
+      <div class="confirmation-panel" id="alumniConfirmation" style="display:none;">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+        <h3>Thank you, <span data-name-slot>there</span>.</h3>
+        <p>We'll verify your details and activate your alumni profile — you'll then be visible to students seeking mentorship in your area.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band reveal">
+    <div class="container">
+      <h2>Already registered?</h2>
+      <p>Log in to view mentorship requests from current students.</p>
+      <a href="login.html" class="btn btn-outline-cream">Login</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="wordmark">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z"/><path d="M6 10.5v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/><path d="M20 8v6"/></svg>
+          <span class="wordmark-stack">
+            <strong>SYDP</strong>
+            <small>Anantnag District</small>
+          </span>
+        </a>
+        <p>A common digital platform connecting every Higher Secondary School, College, student, and alumnus in Anantnag district with the District Administration and Counselling &amp; Youth Development Center.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="counselling.html">Counselling</a></li>
+          <li><a href="career-guidance.html">Career Guidance</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="notice.html">Notices</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Portal</h4>
+        <ul>
+          <li><a href="institutions.html">For Institutions</a></li>
+          <li><a href="alumni.html">Alumni Network</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="appointment.html">Book Appointment</a></li>
+          <li><a href="assessment.html">Self Check-In</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg> District Administration Complex, Anantnag, J&amp;K</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5c0 8.3 6.7 15 15 15l2-4-5-2-2 2c-2.2-1-4-2.8-5-5l2-2-2-5-4 1Z"/></svg> [phone]</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 6 8 7 8-7"/></svg> [email]</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Mon–Sat, 10:00 AM – 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="crisis-disclaimer">If you or someone you know is in immediate distress or crisis, please contact local emergency services or a crisis helpline right away. This portal is not monitored for emergencies.</p>
+      <p class="copyright">&copy; 2026 District Administration, Anantnag. Student &amp; Youth Digital Portal.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
